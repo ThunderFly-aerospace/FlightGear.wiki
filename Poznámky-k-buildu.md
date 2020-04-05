@@ -1,11 +1,11 @@
 ## SimGear
-git clone https://git.code.sf.net/p/flightgear/simgear
-cd simgear
-mkdir build 
-cd build 
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local/simgear../
-make -j 6
-sudo make install
+`   git clone https://git.code.sf.net/p/flightgear/simgear`
+`   cd simgear`
+`   mkdir build `
+`   cd build `
+`   cmake -DCMAKE_INSTALL_PREFIX=/usr/local/simgear../`
+`   make -j 6`
+`   sudo make install`
 
 ## FlightGear 
 git clone https://github.com/ThunderFly-aerospace/FlightGear
