@@ -25,11 +25,11 @@
 `sudo make install`
 
 ## FGData 
-`Download: https://sourceforge.net/projects/flightgear/files/fgdata-ng-boilerplate.git.tar/download`
+Download: https://sourceforge.net/projects/flightgear/files/fgdata-ng-boilerplate.git.tar/download
 
-`mkdir fgdata`
+`wget https://sourceforge.net/projects/flightgear/files/fgdata-ng-boilerplate.git.tar -o fgdata-ng-boilerplate.git.tar`
 
-`cd fgdata`
+`mkdir fgdata; cd fgdata`
 
 `tar -xvf fgdata-ng-boilerplate.git.tar`
 
