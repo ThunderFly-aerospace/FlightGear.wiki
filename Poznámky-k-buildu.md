@@ -51,3 +51,7 @@
 `tar -xvf SceneryPack.PHNL.tgz`
 
 `mv SceneryPack.PHNL/* ../`
+
+## reset FG settings
+cd ~
+rm ~/.fgfs
