@@ -7,7 +7,7 @@
 
 `cd build`
 
-`cmake -DCMAKE_INSTALL_PREFIX=/usr/local/simgear../`
+`cmake -DCMAKE_INSTALL_PREFIX=/usr/local/simgear ../`
 
 `make -j 6`
 
