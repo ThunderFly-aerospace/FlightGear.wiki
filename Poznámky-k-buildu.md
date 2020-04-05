@@ -3,9 +3,7 @@
 
 `cd simgear`
 
-`mkdir build`
-
-`cd build`
+`mkdir build; cd build`
 
 `cmake -DCMAKE_INSTALL_PREFIX=/usr/local/simgear ../`
 
@@ -18,7 +16,7 @@
 
 `cd FlightGear`
 
-`mkdir build`
+`mkdir build; cd build`
 
 `SimGear_DIR="/usr/local/flightgearNext/simgear/" cmake -DCMAKE_INSTALL_PREFIX=/usr/local/flightgearNext/flightgear ../`
 
