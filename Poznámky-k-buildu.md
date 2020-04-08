@@ -51,3 +51,7 @@ Download: https://sourceforge.net/projects/flightgear/files/fgdata-ng-boilerplat
 ## reset FG settings
 cd ~
 rm ~/.fgfs
+
+## Ubuntu build
+### SimGear
+`OSG 3.4` -- error OSG::Image has no setPixel (v hlavičkovém soubou je čemuž nerozumím)
