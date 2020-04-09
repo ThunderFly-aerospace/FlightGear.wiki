@@ -36,7 +36,7 @@
 
 `git pull`
 
-`git checkout --`
+`git checkout -- .`
 
 ## Scenery (Hawai)
 `cd fgdata`
