@@ -25,9 +25,12 @@
 `sudo make install`
 
 ## FGData 
-`wget https://sourceforge.net/projects/flightgear/files/fgdata-ng-boilerplate.git.tar`
 
-`mkdir fgdata; cd fgdata`
+`mkdir fgdata`
+
+`cd fgdata`
+
+`wget https://sourceforge.net/projects/flightgear/files/fgdata-ng-boilerplate.git.tar`
 
 `tar -xvf fgdata-ng-boilerplate.git.tar`
 
@@ -36,17 +39,17 @@
 `git checkout --`
 
 ## Scenery (Hawai)
-`wget https://sourceforge.net/projects/flightgear/files/scenery/SceneryPack.PHNL.tgz`
-
 `cd fgdata`
 
 `mkdir Scenery`
 
 `cd Scenery`
 
+`wget https://sourceforge.net/projects/flightgear/files/scenery/SceneryPack.PHNL.tgz`
+
 `tar -xvf SceneryPack.PHNL.tgz`
 
-`mv SceneryPack.PHNL/* ../`
+`mv SceneryPack.PHNL/* ./`
 
 ## reset FG settings
 cd ~
