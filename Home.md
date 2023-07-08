@@ -8,6 +8,11 @@ The following steps are mainly retrieved from the [FlightGear documentation.](ht
     cd ~/flightgear/dnc-managed
     ~/flightgear/fgmeta/download_and_compile.sh -j$(nproc) --override-repo FGFS=GitHub:github.com/ThunderFly-aerospace/FlightGear.git --component-branch FGFS=tf/gear_fix SIMGEAR FGFS DATA
 
+Alternatively, you could compile FlightGear upstream by following the command, it may solve possible incompatibilities of 'download_and_compile.sh' script and sources.  
+
+    ~/flightgear/fgmeta/download_and_compile.sh -j$(nproc) SIMGEAR FGFS DATA
+
+
 ## Link compiled FlightGear to PX4-FlightGear-bridge
 
 The compiled FlighGear could be used with [PX4-FlightGear-Bridge](https://github.com/ThunderFly-aerospace/PX4-FlightGear-Bridge) in case of properly setting the `FG_BINARY` system variable. 
