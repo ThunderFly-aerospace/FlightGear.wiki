@@ -17,4 +17,7 @@ Alternatively, you could compile FlightGear upstream by following the command, i
 
 The compiled FlighGear could be used with [PX4-FlightGear-Bridge](https://github.com/ThunderFly-aerospace/PX4-FlightGear-Bridge) in case of properly setting the `FG_BINARY` system variable. 
 
-    FG_BINARY=~/flightgear/dnc-managed/install/flightgear/bin/
+    export FG_BINARY=/home/kaklik/flightgear/dnc-managed/run_fgfs.sh
+
+The also needs to be the path to FG models specified. It depends on your system. The example is
+    export FG_MODELS_DIR=/home/[user]/repos/TF/PX4-FlightGear-Bridge/models 
