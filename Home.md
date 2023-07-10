@@ -20,4 +20,5 @@ The compiled FlighGear could be used with [PX4-FlightGear-Bridge](https://github
     export FG_BINARY=/home/kaklik/flightgear/dnc-managed/run_fgfs.sh
 
 The also needs to be the path to FG models specified. It depends on your system. The example is
+
     export FG_MODELS_DIR=/home/[user]/repos/TF/PX4-FlightGear-Bridge/models 
